@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Redwoods Community</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #101813;
+  color: white;
+}
+header {
+  background: #183b27;
+  padding: 22px;
+  text-align: center;
+}
+header h1 { margin: 0; color: #a9e6b6; }
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 15px;
+  background: #14251b;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+}
+nav a:hover { background: #315d3d; }
+main {
+  max-width: 900px;
+  margin: auto;
+  padding: 25px;
+}
+.hero {
+  background: linear-gradient(135deg,#245438,#14251b);
+  padding: 45px 20px;
+  border-radius: 15px;
+  text-align: center;
+}
+.hero h2 { font-size: 30px; }
+.card {
+  background: #1b2920;
+  border: 1px solid #35533d;
+  padding: 22px;
+  border-radius: 12px;
+  margin-top: 20px;
+}
+button {
+  background: #4b965e;
+  border: 0;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #aab8ad;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>🌲 Redwoods Community</h1>
+  <p>United Together. Stronger Together.</p>
+</header>
+
+<nav>
+  <a href="#home">Home</a>
+  <a href="#events">Events</a>
+  <a href="#staff">Staff</a>
+  <a href="#applications">Applications</a>
+  <a href="#appeals">Ban Appeals</a>
+</nav>
+
+<main>
+  <section class="hero" id="home">
+    <h2>Welcome to Redwoods Community!</h2>
+    <p>Your home for the Redwoods ERLC community.</p>
+    <button onclick="document.getElementById('events').scrollIntoView({behavior:'smooth'})">
+      View Events
+    </button>
+  </section>
+
+  <section class="card" id="events">
+    <h2>📅 Community Events</h2>
+    <p>Check back for upcoming community events!</p>
+  </section>
+
+  <section class="card" id="staff">
+    <h2>🛡️ Our Staff</h2>
+    <p>Meet the people who help keep our community running.</p>
+  </section>
+
+  <section class="card" id="applications">
+    <h2>📋 Staff Applications</h2>
+    <p>Interested in joining our team? Applications will be available here.</p>
+  </section>
+
+  <section class="card" id="appeals">
+    <h2>⚖️ Ban Appeals</h2>
+    <p>Need to appeal a community ban? Appeal submissions will be available here.</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 Redwoods Community. All rights reserved.
+</footer>
+</body>
+</html>
