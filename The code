@@ -1,0 +1,18 @@
+REDWOODS COMMUNITY WEBSITE STARTER
+
+Files:
+- public.html: public community website prototype
+- admin.html: staff/admin dashboard prototype
+
+Server schedule:
+- Daily closure: 9:00 PM to 7:12 AM in each visitor's own device time zone.
+- Sunday: closed all day.
+- The public calendar labels the regular closure schedule. Each visitor's browser/device local time zone is used; no single shared time zone is assumed.
+- Staff can add extra closed days and events in the admin prototype.
+
+IMPORTANT LIMITATIONS
+This is a front-end prototype only. It is not deployed or connected to a live database.
+The admin page has no secure login or role enforcement. Browser localStorage is only local to that browser/device and does not sync between users.
+Application and ban appeal submissions are demo placeholders and are not delivered to staff.
+Before public launch, connect a secure backend/database, authentication, owner/admin permissions, application/appeal storage, and Discord bot notifications.
+Do not enter real applicant information or publish the admin page until those protections are implemented.
